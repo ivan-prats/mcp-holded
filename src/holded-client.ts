@@ -4,6 +4,8 @@
  * Auth: API key passed via `key` header.
  */
 
+import fetch from "node-fetch";
+
 export interface HoldedClientOptions {
   apiKey: string;
   baseUrl?: string;
