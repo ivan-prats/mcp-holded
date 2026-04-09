@@ -68,6 +68,8 @@ export function register(server: McpServer, client: HoldedClient) {
       date: z.number().optional().describe("Unix timestamp for document date"),
       notes: z.string().optional().describe("Internal notes"),
       currency: z.string().optional().describe("Currency code (e.g. EUR, USD)"),
+      invoiceNum: z.string().optional().describe("Custom document number (e.g. F170009)"),
+      numSerieId: z.string().optional().describe("Numbering series ID to use"),
     },
     async ({ docType, ...body }) => {
       const data = await client.request({
